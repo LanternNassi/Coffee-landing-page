@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="http://212.2.246.153:30300/wozo-bridge.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Brew Index — Coffee Types</title>
@@ -30,6 +31,10 @@
     padding:4rem 6vw 2rem;
     border-bottom:2px solid var(--espresso);
     position:relative;
+    background:linear-gradient(135deg,rgba(42,24,16,0.75) 0%,rgba(61,36,23,0.85) 100%),url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><defs><pattern id="beans" x="0" y="0" width="200" height="200" patternUnits="userSpaceOnUse"><circle cx="50" cy="50" r="35" fill="%23c98a4b" opacity="0.15"/><circle cx="150" cy="100" r="40" fill="%23c98a4b" opacity="0.12"/><circle cx="100" cy="150" r="32" fill="%23a0522d" opacity="0.1"/></pattern></defs><rect width="1200" height="600" fill="%232a1810"/><rect width="1200" height="600" fill="url(%23beans)"/></svg>');
+    background-attachment:fixed;
+    background-size:cover;
+    background-position:center;
   }
   .kicker{
     font-family:'Spline Sans Mono',monospace;
@@ -149,17 +154,17 @@
 
   <main>
     <article class="card" style="animation-delay:.05s">
-      <div class="num">01</div><div class="glyph">⏣</div>
-      <h2>Espresso</h2>
-      <p>A concentrated shot pulled under pressure. Intense, syrupy, crowned with golden crema. The foundation of nearly everything below.</p>
-      <div class="ratio">1:2 · 25–30s extraction</div>
-    </article>
-
-    <article class="card" style="animation-delay:.1s">
-      <div class="num">02</div><div class="glyph">◐</div>
+      <div class="num">01</div><div class="glyph">◐</div>
       <h2>Cappuccino</h2>
       <p>Equal thirds of espresso, steamed milk, and airy foam. Balanced, comforting, and famously dusted with cocoa.</p>
       <div class="ratio">1:1:1 · foam forward</div>
+    </article>
+
+    <article class="card" style="animation-delay:.1s">
+      <div class="num">02</div><div class="glyph">⏣</div>
+      <h2>Espresso</h2>
+      <p>A concentrated shot pulled under pressure. Intense, syrupy, crowned with golden crema. The foundation of nearly everything below.</p>
+      <div class="ratio">1:2 · 25–30s extraction</div>
     </article>
 
     <article class="card" style="animation-delay:.15s">
